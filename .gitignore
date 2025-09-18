@@ -1,0 +1,8 @@
+# Don't track folders
+__pycache__/
+.devcontainer/
+.vscode/
+.mypy_cache/
+
+# Don't track files
+config.py 

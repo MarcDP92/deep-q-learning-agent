@@ -1,0 +1,25 @@
+Using device cpu
+Model Architecture is MLP
+
+--------------
+Live Mode
+--------------
+
+--------------
+Loading Model
+--------------
+Model loaded
+
+--------------
+Fetching Data
+--------------
+Data ready
+
+--------------
+Choosing Action
+--------------
+Action chosen is 2
+
+--------------
+Executing Action
+--------------
