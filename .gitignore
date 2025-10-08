@@ -5,4 +5,6 @@ __pycache__/
 .mypy_cache/
 
 # Don't track files
-config.py 
+config.py
+*.pkl
+files/result/*.pt

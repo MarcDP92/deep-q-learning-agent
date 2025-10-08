@@ -1,0 +1,5 @@
+# config.example.py
+# Copy this file to config.py and add your Binance API credentials
+
+API_KEY = 'your_binance_api_key_here'
+API_SECRET = 'your_binance_api_secret_here'

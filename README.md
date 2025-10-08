@@ -90,6 +90,21 @@ pip install -r requirements.txt
 
 ### Configuration
 
+#### API Keys Setup (Required for Live Mode)
+
+1. Create a `config.py` file in the root directory:
+```python
+# config.py
+API_KEY = 'your_binance_api_key_here'
+API_SECRET = 'your_binance_api_secret_here'
+```
+
+2. **IMPORTANT**: Never commit `config.py` to the repository. It's already in `.gitignore`.
+
+3. Get your Binance API keys from: [Binance API Management](https://www.binance.com/en/my/settings/api-management)
+
+#### Model Parameters
+
 Edit the `settings.py` file to adjust model parameters:
 
 ```python
@@ -256,6 +271,16 @@ This project is inspired by:
 - Includes **live trading mode** with Binance API
 - Implements **statistical hypothesis testing** for validation
 
+## 🤝 Contributing
+
+Contributions are welcome! For major changes:
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
 ## 📝 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -275,7 +300,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 🙏 Acknowledgments
 
 - Xiang Gao for the foundational research on DQN for trading
-- La Salle Barcelona University for providing the space and opportunity to let me develop this project
+- La Salle Barcelona University for providing the space and opportunity to develop this project
 - Jordi Peralta for being an excellent tutor and guide for this project
 
 ## 🔧 Troubleshooting
